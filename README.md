@@ -50,3 +50,7 @@ to December 2015.
 
 The cleaned dataset contains 5,819,079 flight records
 and is shared through Google Drive due to its large size.
+
+## Tableau Dashboard
+
+[View Tableau Dashboard](https://public.tableau.com/app/profile/gautam.gupta2633/viz/FlightDelaysandCancellations_17984592877740/FlightDelaysCancellations?publish=yes)
