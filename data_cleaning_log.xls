@@ -1,0 +1,16 @@
+Issue,Action Taken,Impact
+Missing arrival delays in cancelled flights,Retained null values,89884 cancelled flights
+Missing arrival delays in diverted flights,Retained null values,15187 non-cancelled diverted flights
+Missing cancellation reasons,Retained null values for non-cancelled flights,Preserved meaningful missing values
+Missing delay cause values,Retained null values,Avoided incorrect zero assumptions
+Missing scheduled time,Retained null values,6 records affected
+Duplicate records,Checked all three datasets,No duplicates found
+Negative delay values,Retained valid negative values,Preserved early arrival and departure information
+Unmatched airline codes,Validated against airline lookup,All airline codes matched
+Unmatched airport codes,Retained records and excluded unmatched codes from airport and route analysis,486165 records affected
+HHMM time format,Validated time values and extracted departure hour,Enabled hourly analysis
+Data transformation,Created analytical columns,Enabled detailed EDA
+Data joining,Performed left joins,Added 13 columns without losing records
+Invalid negative values,"Checked distance, duration, taxi time and delay cause columns",No invalid negative values found
+Invalid HHMM values,Checked valid hours and minutes,No invalid HHMM values found
+Invalid binary values,Checked CANCELLED and DIVERTED columns,Both binary columns contain valid values (0 and 1)
