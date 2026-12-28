@@ -40,3 +40,13 @@ However, 79.06% of the warnings were false alarms, so the tool needs further imp
 - Operations teams should monitor high-risk airlines, airports, routes and departure times.
 - Use the advisory tool to provide early warnings, not confirmed delay predictions.
 - Improve the advisory tool using more recent data to reduce false warnings.
+
+## Dataset
+
+The dataset contains US flight records from January
+to December 2015.
+
+- [flights Dataset]((https://drive.google.com/file/d/1bbtTVjvQHvR7WSBKSQzfKXSmPeVfvP8b/view?usp=drive_link))
+
+The cleaned dataset contains 5,819,079 flight records
+and is shared through Google Drive due to its large size.
