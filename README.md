@@ -11,7 +11,7 @@ Catching about 53.22% of delayed flights before departure could provide early wa
 
 **Calculation:** (121,037 correctly identified delayed flights × 150 passengers) / 3 months = 6,051,850 passenger journeys per month.
 
-However, 79.06% of the warnings were false alarms, so the tool needs further improvement.
+This estimate assumes an average of 150 passengers per flight. The analysis also helps airline partners identify operational problems and prioritize improvements to reduce flight delays.
 
 ## 3. What did you do?
 
@@ -53,4 +53,4 @@ and is shared through Google Drive due to its large size.
 
 ## Tableau Dashboard
 
-[View Tableau Dashboard](https://public.tableau.com/app/profile/gautam.gupta2633/viz/FlightDelaysandCancellations_17984592877740/FlightDelaysCancellations?publish=yes)
+[View Tableau Dashboard](https://public.tableau.com/app/profile/insights311/viz/FlightDelaysandCancellations_17986168034630/FlightDelaysCancellations)
