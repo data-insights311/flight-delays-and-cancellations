@@ -1,5 +1,5 @@
-# Flight Delays and Cancellations
-### What Is Going Wrong, and Can We See It Coming?
+# What Is Going Wrong, and Can We See It Coming?
+### Flight Delays and Cancellations
 
 ## 1. What problem does this solve?
 
@@ -7,11 +7,15 @@ This analysis identifies flights with a higher risk of delays and helps operatio
 
 ## 2. What is the business impact?
 
-Catching about 53.22% of delayed flights before departure could provide early warnings for approximately 6.05 million passenger journeys per month, assuming an average of 150 passengers per flight.
+Late aircraft and airline-related issues make up 72.04% of recorded delay minutes. Airlines can focus on reducing these delays.
 
-**Calculation:** (121,037 correctly identified delayed flights × 150 passengers) / 3 months = 6,051,850 passenger journeys per month.
+Early morning flights have a lower delay rate (8.79%) than evening flights (25.28%). This can help passengers choose flights with a lower risk of delay.
 
-This estimate assumes an average of 150 passengers per flight. The analysis also helps airline partners identify operational problems and prioritize improvements to reduce flight delays.
+The advisory tool identified 53.22% of delayed flights in the test data. This could help provide correct early warnings for around 6.05 million passenger journeys per month.
+
+Calculation: (121,037 × 150) / 3 = 6,051,850 passenger journeys per month.
+
+This estimate assumes 150 passengers per flight. However, 79.06% of the warnings were false alarms, so the tool needs further improvement before actual use.
 
 ## 3. What did you do?
 
