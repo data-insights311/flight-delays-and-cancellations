@@ -35,15 +35,16 @@ This estimate assumes 150 passengers per flight. However, 79.06% of the warnings
 - Evening flights had a higher delay rate (25.28%) than early morning flights (8.79%).
 - Late aircraft delays contributed 39.84% of recorded delay minutes.
 - Weather caused 54.35% of flight cancellations.
-- Longer-duration flights were more likely to recover from departure delays.
+- Spirit Airlines recorded the highest monthly delay rate of 47.28% in June.
+- Long-duration flights recovered from departure delays more often (29.29%) than short-duration flights (14.37%).
 
 ## 5. What should someone do about it?
 
-- Passengers should prefer morning flights when possible.
-- Airlines should focus on reducing late aircraft delays.
-- Operations teams should monitor high-risk airlines, airports, routes and departure times.
-- Use the advisory tool to provide early warnings, not confirmed delay predictions.
-- Improve the advisory tool using more recent data to reduce false warnings.
+- Passengers should prefer early morning flights whenever possible, as they recorded the lowest delay rate of 8.79%.
+- Airlines should focus on improving aircraft turnaround times and reducing delays caused by late incoming aircraft.
+- Operations teams should closely monitor frequently delayed routes, airports and evening flights.
+- The flight-tracking platform should display historical delay rates during flight booking.
+- The advisory tool should be improved and tested with recent flight and weather data before sending warnings to passengers.
 
 ## Dataset
 
